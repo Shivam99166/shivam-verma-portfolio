@@ -1,7 +1,9 @@
 # Shivam Verma — Personal Developer Portfolio
 
-> **Project Phase:** Phase 0 — Planning, Requirements, Design System & Architecture  
-> **Status:** Architecture & Requirements Ready for Review. Implementation begins in Phase 1 upon approval.
+> **Status:** ✅ Live in Production  
+> **Live URL:** [shivam-verma-portfolio-seven.vercel.app](https://shivam-verma-portfolio-seven.vercel.app/)  
+> **Repository:** [github.com/Shivam99166/shivam-verma-portfolio](https://github.com/Shivam99166/shivam-verma-portfolio)  
+> **Deployed:** Vercel (Automatic Git Integration)
 
 ---
 
@@ -13,7 +15,7 @@ The portfolio is designed to communicate technical credibility and engineering v
 
 ---
 
-## 2. Planned Features
+## 2. Features
 
 - **Hero Section:** Concise technical positioning, headline, and primary call-to-action buttons ("View Projects", "Download Resume").
 - **About Section:** Narrative on engineering trajectory, systems thinking, full-stack competencies, and academic background.
@@ -43,22 +45,19 @@ The portfolio is designed to communicate technical credibility and engineering v
 
 ---
 
-## 4. Planned Setup & Development Instructions
-
-> [!NOTE]
-> The steps below are planned instructions for when the application codebase is scaffolded in Phase 1. Currently, the repository contains planning and architecture specifications.
+## 4. Local Setup & Development
 
 ### Prerequisites
-- Node.js (version 18.0.0 or higher recommended)
-- npm or pnpm
+- Node.js 18.0.0 or higher
+- npm
 
-### Planned Local Setup (Phase 1+)
+### Setup
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Shivam99166/Portfolio.git
-cd Portfolio
+git clone https://github.com/Shivam99166/shivam-verma-portfolio.git
+cd shivam-verma-portfolio
 
-# 2. Install dependencies (once scaffolded)
+# 2. Install dependencies
 npm install
 
 # 3. Start local development server
@@ -72,42 +71,14 @@ npm run build
 
 ## 5. Development Roadmap & Phase Status
 
-- [x] **Phase 0 — Planning & Requirements:**
-  - Workspace inspection & public repository analysis
-  - Product Requirements Document (`docs/PRD.md`)
-  - Visual Design System (`docs/DESIGN_SYSTEM.md`)
-  - System Architecture & Data Models (`docs/ARCHITECTURE.md`)
-  - Task Roadmap & Dependency Tracker (`docs/TASKS.md`)
-  - AI Pair-Programming Rules (`AGENTS.md`)
-- [x] **Phase 1 — Project Foundation & Scaffolding:**
-  - Vite + React + TypeScript initialization
-  - Tailwind CSS design token setup
-  - Typography, base CSS, and core UI primitives
-  - Strongly typed data layer scaffolding
-- [x] **Phase 2 — Homepage Implementation:**
-  - Navbar, Hero, About, Skills, Projects, Experience, Achievements, Education, Contact, and Footer
-- [x] **Phase 2.1 — Portfolio Content Refresh & Professional Repositioning:**
-  - Repositioned primary role to Software Development Engineer (SDE)
-  - Retail Inventory Management System elevated to Flagship Project (Order #1)
-  - Technical skills structured across 8 domains (Languages, Backend, Frontend, Databases, AI/ML, Tools, CS Fundamentals, Application Security)
-  - Verified achievements categorized into qualifications, shortlists, contributions, ratings, and milestones
-- [x] **Phase 3 — Project Case Studies & Deep-Dives:**
-  - Accessible `ProjectCaseStudyModal` with focus trapping, `Esc` dismiss, scroll lock, and enlarged screenshot lightboxes
-  - Detailed case studies for all 4 featured projects with architecture flows, engineering decisions, and personal contributions
-  - Real asset integration: professional profile photo in Hero, active `resume.pdf` download across site, real screenshots for Retail Inventory, Certificate Verification, and HireSense AI
-- [x] **Phase 4 — Quality Assurance & Optimization:**
-  - Standardized all project asset directories to lowercase (`public/projects/`)
-  - Hero profile photo compressed from 2,055 KB to 105 KB (95% reduction) with original preserved in `assets_backup/`
-  - High-performance WebP screenshots generated for all project case studies (saving up to 88% bandwidth)
-  - Accessible skip-to-content anchor, Tab key focus trapping, and hierarchical Escape key dismissal
-  - Code-split `ProjectCaseStudyModal` via React `lazy` & `Suspense` reducing initial bundle size
-  - Comprehensive SEO meta tags, OpenGraph sharing, Twitter cards, and schema.org Person JSON-LD
-- [x] **Phase 5 — Production Deployment Preparation & Git Initialization:**
-  - Initialized main Git repository with verified `.gitignore` exclusions
-  - Committed clean release tree (`feat: launch professional software engineering portfolio`)
-  - Configured zero-config Vercel build settings (`vite build`, `dist`)
-  - Documented complete project handoff, maintenance workflows, and CI/CD redeployment guidelines
-  - Vercel deployment, live URL verification, final review
+- [x] **Phase 0 — Planning & Requirements:** PRD, Design System, Architecture, Task Roadmap, AGENTS.md
+- [x] **Phase 1 — Project Foundation & Scaffolding:** Vite + React + TypeScript + Tailwind CSS + typed data layer
+- [x] **Phase 2 — Homepage Implementation:** Navbar, Hero, About, Skills, Projects, Experience, Achievements, Education, Contact, Footer
+- [x] **Phase 2.1 — Content Refresh & Repositioning:** SDE role, Retail Inventory flagship, 8-domain skills matrix, verified achievements
+- [x] **Phase 3 — Project Case Studies:** Accessible modal, 4 deep-dive case studies, real assets (profile photo, screenshots, resume PDF)
+- [x] **Phase 4 — QA, Accessibility & Performance:** WCAG 2.2 AA, responsive audit, 95% photo compression, WebP screenshots, code-split modal, SEO meta tags, structured data
+- [x] **Phase 5 — Production Deployment:** Git repository initialized, pushed to GitHub, deployed on Vercel, production URL verified
+- [x] **Phase 5 (Post-Deploy) — Final Configuration:** Canonical URL, absolute OG/Twitter image URLs, Person JSON-LD, robots.txt, sitemap.xml, README and docs updated
 
 ---
 
